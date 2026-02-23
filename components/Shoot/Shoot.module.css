@@ -1,0 +1,23 @@
+.container_shoot{
+    width: 50vw;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    position: absolute;
+    bottom: 0;
+    z-index: 2;
+}
+
+.bola{
+    display: flex;
+    position: absolute;
+    bottom: 0;
+}
+
+.golkeeper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translate(0px, -10px);
+}
