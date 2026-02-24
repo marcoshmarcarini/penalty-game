@@ -1,6 +1,6 @@
 .container_shoot{
-    width: 50vw;
-    height: 60vh;
+    /* width: 50vw;
+    height: 60vh; */
     display: flex;
     justify-content: center;
     align-items: flex-end;
